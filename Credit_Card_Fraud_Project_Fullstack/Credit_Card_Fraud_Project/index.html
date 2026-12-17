@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FraudGuard | Credit Card Fraud Risk Analysis</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">FG</span><span>Fraud<span class="accent">Guard</span></span></a>
+    <nav>
+      <a class="active" href="#home">Home</a>
+      <a href="#detect">Fraud Detection</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#about">About</a>
+    </nav>
+    <span class="status"><i></i> Risk monitoring</span>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">INTELLIGENT TRANSACTION SECURITY</p>
+        <h1>Detect risk.<br><span>Protect every transaction.</span></h1>
+        <p class="hero-text">A machine-learning based credit card fraud analysis platform that helps review transaction risk and understand model performance.</p>
+        <a class="button primary" href="#detect">Check a transaction <span>→</span></a>
+      </div>
+      <div class="hero-card">
+        <div class="card-top"><span>RISK OVERVIEW</span><span class="live">● DEMO</span></div>
+        <div class="shield">✓</div>
+        <h2>Smarter fraud analysis</h2>
+        <p>Review transaction details and explore the risk insights.</p>
+        <div class="mini-stats"><div><b>ML</b><small>Model based</small></div><div><b>24/7</b><small>Monitoring concept</small></div><div><b>01</b><small>Risk workflow</small></div></div>
+      </div>
+    </section>
+
+    <section class="section" id="detect">
+      <div class="section-heading"><p class="eyebrow">TRANSACTION REVIEW</p><h2>Fraud detection</h2><p>Enter sample transaction details to preview the interface.</p></div>
+      <div class="form-card">
+        <div class="notice">Transactions are sent to the local Python backend. A real prediction appears only after your trained ML pipeline is connected.</div><div id="backendStatus" class="backend-status pending">Checking backend...</div>
+        <form id="fraudForm">
+          <label>Transaction amount (₹)<input id="amount" type="number" min="0" step="0.01" placeholder="e.g. 2500" required></label>
+          <label>Merchant category<select id="category" required><option value="">Select category</option><option>Retail</option><option>Food</option><option>Travel</option><option>Online Shopping</option><option>Fuel</option><option>Other</option></select></label>
+          <label>City<input id="city" type="text" placeholder="e.g. Chennai" required></label>
+          <label>Transaction type<select id="type"><option>Card present</option><option>Online</option><option>Contactless</option></select></label>
+          <button class="button primary" type="submit">Review transaction <span>→</span></button>
+        </form>
+        <div id="result" class="result" aria-live="polite">Your transaction review will appear here.</div>
+      </div>
+    </section>
+
+    <section class="section dashboard-section" id="dashboard">
+      <div class="section-heading"><p class="eyebrow">POWER BI REPORT</p><h2>Risk analysis dashboard</h2><p>Use this area to display your completed Power BI report.</p></div>
+      <div class="embed-placeholder"><div class="embed-icon">▥</div><h3>Power BI dashboard goes here</h3><p>After publishing your report, you can add its secure embed link here.</p></div>
+    </section>
+
+    <section class="section about" id="about">
+      <div><p class="eyebrow">ABOUT THE PROJECT</p><h2>Turning transaction data into useful insight.</h2></div>
+      <p>This academic project combines data analysis, machine learning and business intelligence to study suspicious credit card transactions. The final system will connect a web interface to a Python prediction service and a SQL database.</p>
+    </section>
+  </main>
+
+  <footer><span>FraudGuard · Credit Card Fraud Detection & Risk Analysis</span><span>Academic project prototype</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>

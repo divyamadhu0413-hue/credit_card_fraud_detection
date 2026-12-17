@@ -1,0 +1,28 @@
+# Original datasets
+fraudTrain.csv
+fraudTest.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Database
+*.db
+
+# Secrets
+.env
+
+# Logs
+*.log
+# Generated prediction files
+fraud_detection_predictions.csv
+
+# Jupyter temporary files
+.ipynb_checkpoints/
